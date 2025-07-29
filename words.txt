@@ -1,0 +1,8 @@
+SQM
+CEM
+Call setup
+IMSI
+TMSI
+IMEI
+TAC
+LAC
